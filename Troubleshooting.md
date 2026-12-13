@@ -32,24 +32,25 @@ Use an output name reported by the command.
 
 ## Configuration changes do not apply
 
-- Confirm you edited the file selected by `--config`, if that option was used.
-- Validate it:
+*   Confirm you edited the file selected by `--config`, if that option was used.
 
-  ```sh
-  life-wallpaper --validate-config ~/.config/life-wallpaper/config.toml
-  ```
+*   Validate it:
 
-- Inspect the merged settings:
+    ```sh
+    life-wallpaper --validate-config ~/.config/life-wallpaper/config.toml
+    ```
 
-  ```sh
-  life-wallpaper --dump-config
-  ```
+*   Inspect the merged settings:
 
-- Send a reload signal:
+    ```sh
+    life-wallpaper --dump-config
+    ```
 
-  ```sh
-  pkill -HUP life-wallpaper
-  ```
+*   Send a reload signal:
+
+    ```sh
+    pkill -HUP life-wallpaper
+    ```
 
 CLI flags override the file, so a command-line override can make a file edit appear ineffective.
 

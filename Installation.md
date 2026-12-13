@@ -2,8 +2,8 @@
 
 ## Requirements
 
-- A Rust toolchain with `cargo`.
-- A Wayland compositor that supports `zwlr_layer_shell_v1`.
+*   A Rust toolchain with `cargo`.
+*   A Wayland compositor that supports `zwlr_layer_shell_v1`.
 
 This application is not intended for a plain X11 session.
 
@@ -16,9 +16,10 @@ From the repository root:
 ```
 
 The script builds the optimized release binary and installs:
-- executable to `~/.local/bin`
-- manual page to `~/.local/share/man/man1`
-- example TOML files to `~/.local/share/life-wallpaper/config_example`
+
+*   executable to `~/.local/bin`
+*   manual page to `~/.local/share/man/man1`
+*   example TOML files to `~/.local/share/life-wallpaper/config_example`
 
 It creates `~/.config/life-wallpaper/config.toml` from the default template only if the file does not already exist. Existing settings are preserved.
 

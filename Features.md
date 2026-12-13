@@ -5,9 +5,10 @@
 The documented built-in rule names are `life`, `highlife`, `daynight`, `seeds`, `brain`, and `rotate`. Rules can also be supplied in B/S notation, such as `B3/S23`.
 
 Grid topologies:
-- `square`: eight neighbours.
-- `hex`: six neighbours on an offset layout; an even row count is used.
-- `von-neumann`: four neighbours.
+
+*   `square`: eight neighbours.
+*   `hex`: six neighbours on an offset layout; an even row count is used.
+*   `von-neumann`: four neighbours.
 
 Life-like rules and Brian's Brain work on all supported topologies.
 
@@ -15,14 +16,14 @@ Life-like rules and Brian's Brain work on all supported topologies.
 
 The board is not routinely cleared. Instead, the application can add activity to calm regions and thin out settled clutter.
 
-- `stagnation_secs` and `calm_pct`: add new life when the board becomes calm.
-- `local_calm_secs` and `tile_size`: revive a quiet tile.
-- `decay_after` and `decay_chance`: gradually remove cells stuck in settled shapes.
-- `noise_per_sec`: add random single-cell disturbances.
-- `rule_shift_*`: temporarily change rules; ripple mode moves the change across tiles, while global mode changes the whole board.
-- `fastforward` and `fastforward_speed`: run extra generations during calm periods.
-- `colonies`, `colony_mutation`, `colony_colors`: newborn cells inherit a parent-colony color, with occasional mutation.
-- `traffic`, `gun_secs`, and `symmetry_chance`: add moving pattern convoys, limit Gosper gun lifetime, and vary injected soup symmetry.
+*   `stagnation_secs` and `calm_pct`: add new life when the board becomes calm.
+*   `local_calm_secs` and `tile_size`: revive a quiet tile.
+*   `decay_after` and `decay_chance`: gradually remove cells stuck in settled shapes.
+*   `noise_per_sec`: add random single-cell disturbances.
+*   `rule_shift_*`: temporarily change rules; ripple mode moves the change across tiles, while global mode changes the whole board.
+*   `fastforward` and `fastforward_speed`: run extra generations during calm periods.
+*   `colonies`, `colony_mutation`, `colony_colors`: newborn cells inherit a parent-colony color, with occasional mutation.
+*   `traffic`, `gun_secs`, and `symmetry_chance`: add moving pattern convoys, limit Gosper gun lifetime, and vary injected soup symmetry.
 
 `soft_reset_secs` is an optional full-reset timer and defaults to `0` (off). The README notes that older generated config files may contain `soft_reset_secs = 300`; set it to `0` or remove it if you do not want timed resets.
 
@@ -36,11 +37,11 @@ The control socket documentation lists the complete set of accepted injection na
 
 Hyprland-only options include workspace/window events, locating window geometry, pointer trails/sparks/soup, and idle detection. These integrations do nothing outside Hyprland.
 
-- `hypr_events`: react to workspace and window events.
-- `hypr_locate`: use Hyprland to locate windows for localized effects.
-- `cursor`: leave cells along the pointer path, as a sparkle, or as a soup.
-- `workspace_ripple`: ripple an alternative rule after a workspace switch.
-- `idle`: reduce activity after a period without pointer or window/workspace activity.
+*   `hypr_events`: react to workspace and window events.
+*   `hypr_locate`: use Hyprland to locate windows for localized effects.
+*   `cursor`: leave cells along the pointer path, as a sparkle, or as a soup.
+*   `workspace_ripple`: ripple an alternative rule after a workspace switch.
+*   `idle`: reduce activity after a period without pointer or window/workspace activity.
 
 Keyboard-only activity inside a single window is not treated as idle activity, per the project README.
 

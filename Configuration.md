@@ -22,10 +22,10 @@ On first launch, the application attempts to create the selected file from the b
 
 Settings are merged in this order; later sources override earlier ones:
 
-1. Built-in defaults
-2. Selected preset
-3. Configuration file
-4. Command-line flags
+1.  Built-in defaults
+2.  Selected preset
+3.  Configuration file
+4.  Command-line flags
 
 A preset remains active on the first run even when the app creates a default config file.
 

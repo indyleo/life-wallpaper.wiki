@@ -66,9 +66,9 @@ crown lantern petals cross soup convoy methuselah clock text=WORDS
 
 ## Replies and exit codes
 
-- Exit `0`: reply begins with `ok`.
-- Exit `1`: server returned an error reply.
-- Exit `2`: the client could not reach the wallpaper or could not complete the request.
+*   Exit `0`: reply begins with `ok`.
+*   Exit `1`: server returned an error reply.
+*   Exit `2`: the client could not reach the wallpaper or could not complete the request.
 
 Injections share a cooldown with beat and Hyprland events; a flood can be rejected with `err busy`.
 

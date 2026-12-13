@@ -48,11 +48,11 @@ cargo test
 
 ## Suggested contribution workflow
 
-1. Fork the repository on GitHub.
-2. Create a focused branch.
-3. Make the change and add/update tests where appropriate.
-4. Run formatting, linting, and tests.
-5. Open a pull request using the repository template.
-6. Include a concise explanation, related issue, and any user-visible behavior changes.
+1.  Fork the repository on GitHub.
+2.  Create a focused branch.
+3.  Make the change and add/update tests where appropriate.
+4.  Run formatting, linting, and tests.
+5.  Open a pull request using the repository template.
+6.  Include a concise explanation, related issue, and any user-visible behavior changes.
 
 Do not claim a feature is supported until its implementation and tests confirm it.

@@ -26,11 +26,11 @@ life-wallpaper --preset neon-brain --fps 6
 
 The repository includes matching TOML examples:
 
-- `config_example/config.default.toml`
-- `config_example/ambient.toml`
-- `config_example/matrix-rain.toml`
-- `config_example/neon-brain.toml`
-- `config_example/minimal.toml`
+*   `config_example/config.default.toml`
+*   `config_example/ambient.toml`
+*   `config_example/matrix-rain.toml`
+*   `config_example/neon-brain.toml`
+*   `config_example/minimal.toml`
 
 You can copy a file's settings into your active configuration file. Saving the file triggers automatic reload.
 

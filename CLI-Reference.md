@@ -26,17 +26,17 @@ for the exact usage text from the built binary.
 
 The man page documents options including:
 
-- `--cell-size PX`
-- `--fps HZ`
-- `--density VALUE`
-- `--rule RULE`
-- `--color COLOR`
-- `--[no-]trail`
-- `--[no-]rain`
-- `--[no-]overlay`
-- `--[no-]sysload`
-- `--[no-]patterns`
-- `--[no-]stamps`
+*   `--cell-size PX`
+*   `--fps HZ`
+*   `--density VALUE`
+*   `--rule RULE`
+*   `--color COLOR`
+*   `--[no-]trail`
+*   `--[no-]rain`
+*   `--[no-]overlay`
+*   `--[no-]sysload`
+*   `--[no-]patterns`
+*   `--[no-]stamps`
 
 Many configuration keys can also be passed as command-line flags, with underscores converted to dashes. Consult `life-wallpaper --help` for the exact flags supported by the current build.
 

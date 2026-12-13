@@ -7,8 +7,9 @@
 File: `.github/workflows/rust.yml`
 
 Triggers:
-- Pushes to `main`
-- Pull requests targeting `main`
+
+*   Pushes to `main`
+*   Pull requests targeting `main`
 
 The workflow checks out the repository, runs `cargo build --verbose`, then `cargo test --verbose` on Ubuntu.
 
@@ -17,7 +18,8 @@ The workflow checks out the repository, runs `cargo build --verbose`, then `carg
 File: `.github/workflows/release.yml`
 
 Trigger:
-- Push to `main`
+
+*   Push to `main`
 
 The workflow reads the package version from `Cargo.toml`, forms a `v<version>` tag, checks whether that release already exists, and creates a GitHub Release when it does not. It uses generated release notes. Tags containing `-` are marked as prereleases.
 
@@ -26,9 +28,10 @@ The workflow requests `contents: write` permission to publish the release.
 ## Repository templates
 
 The repository includes:
-- Bug report template
-- Feature request template
-- Pull request template
+
+*   Bug report template
+*   Feature request template
+*   Pull request template
 
 The PR checklist asks for `cargo fmt`, `cargo clippy`, and `cargo test`, and asks contributors to bump the version in `Cargo.toml` when a release is intended.
 
@@ -37,21 +40,23 @@ The directory is named `contributuion_templates/` in the supplied repository sna
 ## GitHub Wiki
 
 The companion `github-wiki/` directory in this package contains pages named for GitHub Wiki usage:
-- `Home.md`
-- `_Sidebar.md`
-- `Installation.md`
-- `Quick-Start.md`
-- `Configuration.md`
-- `Features.md`
-- `CLI-Reference.md`
-- `Development.md`
-- `GitHub-Workflows.md`
+
+*   `Home.md`
+*   `_Sidebar.md`
+*   `Installation.md`
+*   `Quick-Start.md`
+*   `Configuration.md`
+*   `Features.md`
+*   `CLI-Reference.md`
+*   `Development.md`
+*   `GitHub-Workflows.md`
 
 To publish:
-1. Open the repository's **Wiki** tab and enable the wiki if it is not enabled.
-2. Clone the wiki repository (GitHub exposes it as `<owner>/<repo>.wiki.git`).
-3. Copy the contents of `github-wiki/` into that clone.
-4. Commit and push.
+
+1.  Open the repository's **Wiki** tab and enable the wiki if it is not enabled.
+2.  Clone the wiki repository (GitHub exposes it as `<owner>/<repo>.wiki.git`).
+3.  Copy the contents of `github-wiki/` into that clone.
+4.  Commit and push.
 
 ## Documentation site
 
